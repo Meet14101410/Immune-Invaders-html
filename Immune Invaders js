@@ -1,0 +1,13 @@
+let score = 0;
+
+const virus = document.getElementById("virus");
+const scoreDisplay = document.getElementById("score");
+
+virus.onclick = () => {
+  score++;
+  scoreDisplay.textContent = score;
+
+  virus.style.position = "absolute";
+  virus.style.left = Math.random() * 80 + "%";
+  virus.style.top = Math.random() * 80 + "%";
+};
