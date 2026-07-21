@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Immune Invaders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🛡️ Immune Invaders</h1>
+  <p>Score: <span id="score">0</span></p>
+
+  <div id="game">
+    <button id="virus">🦠 Virus</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
