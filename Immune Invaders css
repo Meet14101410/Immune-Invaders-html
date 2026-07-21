@@ -1,0 +1,27 @@
+body{
+  font-family:Arial,sans-serif;
+  text-align:center;
+  background:#e8f5e9;
+}
+
+h1{
+  color:#2e7d32;
+}
+
+#game{
+  margin-top:40px;
+}
+
+#virus{
+  font-size:40px;
+  padding:20px;
+  border:none;
+  border-radius:50%;
+  background:#ff5252;
+  cursor:pointer;
+  transition:.2s;
+}
+
+#virus:hover{
+  transform:scale(1.1);
+}
